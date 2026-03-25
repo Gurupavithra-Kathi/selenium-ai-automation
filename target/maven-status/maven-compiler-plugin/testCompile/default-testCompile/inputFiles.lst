@@ -1,0 +1,14 @@
+C:\selenium\selenium-ui-testing\src\test\java\BaseClass\baseClass.java
+C:\selenium\selenium-ui-testing\src\test\java\pageLayer\RegistrationPage.java
+C:\selenium\selenium-ui-testing\src\test\java\pageLayer\signUpPage.java
+C:\selenium\selenium-ui-testing\src\test\java\tests\failedTest.java
+C:\selenium\selenium-ui-testing\src\test\java\tests\RegistrationTests.java
+C:\selenium\selenium-ui-testing\src\test\java\tests\signUpTest.java
+C:\selenium\selenium-ui-testing\src\test\java\utilities\DynamicData.java
+C:\selenium\selenium-ui-testing\src\test\java\utilities\excelReaders.java
+C:\selenium\selenium-ui-testing\src\test\java\utilities\ListenersClass.java
+C:\selenium\selenium-ui-testing\src\test\java\utilities\RetryAnalyser.java
+C:\selenium\selenium-ui-testing\src\test\java\utilities\ScreenshotUtilities.java
+C:\selenium\selenium-ui-testing\src\test\java\utilities\WaitUtils.java
+C:\selenium\selenium-ui-testing\src\test\java\utilities\webElementUtils.java
+C:\selenium\selenium-ui-testing\src\test\java\utilities\WebzDriverUtilities.java

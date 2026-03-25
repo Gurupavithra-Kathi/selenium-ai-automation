@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="ParallelTests" parallel="tests" thread-count="2">
+    <listeners>
+        <listener class-name="utilities.ListenersClass"/>
+               <listener class-name="utilities.ExtentReport"/>
+       
+    </listeners>
+ 
+    <test name="ChromeTests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.signUpTest"/>
+             <class name="tests.loginWithFakerDDT"/>
+            <class name="tests.dataDrivenLogin"/>
+              <class name="tests.AddToCartTest"/>
+            <class name="tests.RegistrationTests"/>
+             <class name="tests.failedTest"/>
+             
+        </classes>
+    </test>
+
+    
+</suite>

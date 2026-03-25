@@ -1,0 +1,14 @@
+tests\RegistrationTests.class
+utilities\WaitUtils.class
+tests\failedTest.class
+pageLayer\signUpPage.class
+utilities\ListenersClass.class
+utilities\DynamicData.class
+utilities\excelReaders.class
+pageLayer\RegistrationPage.class
+BaseClass\baseClass.class
+tests\signUpTest.class
+utilities\WebzDriverUtilities.class
+utilities\ScreenshotUtilities.class
+utilities\RetryAnalyser.class
+utilities\webElementUtils.class
